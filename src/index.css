@@ -1,0 +1,104 @@
+@import "tailwindcss";
+
+@theme {
+  --font-rubik: "Rubik", sans-serif;
+  --color-ms-primary: #020D26;
+  --color-ms-navy: #06163A;
+  --color-ms-blue: #002373;
+  --color-ms-accent: #FF5E14;
+  --color-ms-green: #288B16;
+  --color-ms-secondary: #54595F;
+  --color-ms-text: #7A7A7A;
+  --color-ms-light: #F5F6F7;
+  --color-ms-footer: #F9F9F9;
+  --color-ms-border: #D2D2D2;
+  --color-ms-slate: #C1CDE5;
+  --color-ms-muted: #CBCFD9;
+}
+
+@layer base {
+  html {
+    font-family: "Rubik", sans-serif;
+    scroll-behavior: smooth;
+    color: #7A7A7A;
+    background-color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  body {
+    font-family: "Rubik", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    color: #7A7A7A;
+    background-color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: "Rubik", sans-serif;
+  }
+
+  :focus-visible {
+    outline: 2px solid #FF5E14;
+    outline-offset: 2px;
+  }
+}
+
+/* Smooth fade-slide animation for sliders */
+@keyframes msFadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes msSlideUp {
+  from {
+    opacity: 0;
+    transform: translateY(18px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.ms-fade-in {
+  animation: msFadeIn 0.65s ease both;
+}
+
+.ms-slide-up {
+  animation: msSlideUp 0.6s ease both;
+}
+
+/* Infinite smooth client logo marquee */
+@keyframes msMarquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.ms-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: msMarquee 45s linear infinite;
+}
+
+.ms-marquee-track:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ms-marquee-track {
+    animation: none;
+  }
+  .ms-fade-in,
+  .ms-slide-up {
+    animation: none;
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "MetalSquare",
+  "description": "MetalSquare is India’s leading portable cabin, e-house, container cabin, porta cabin, siteoffice and prefab structure manufacturer and supplier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
