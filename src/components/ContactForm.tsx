@@ -105,7 +105,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ compact = false, defau
 
     try {
       const encoded = new URLSearchParams({
-        'form-name': 'contact-enquiry',
+        'form-name': 'contact',
         'bot-field': botField,
         name: values.name.trim(),
         email: values.email.trim(),
@@ -139,7 +139,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ compact = false, defau
 
   return (
     <form
-      name="contact-enquiry"
+      name="contact"
       method="POST"
       data-netlify="true"
       data-netlify-honeypot="bot-field"
@@ -147,7 +147,7 @@ export const ContactForm: React.FC<ContactFormProps> = ({ compact = false, defau
       noValidate
       className="space-y-4"
     >
-      <input type="hidden" name="form-name" value="contact-enquiry" />
+      <input type="hidden" name="form-name" value="contact" />
       <div className="hidden" aria-hidden="true">
         <label htmlFor="ms-bot-field">
           Don&apos;t fill this out if you&apos;re human:

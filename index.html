@@ -10,9 +10,8 @@
     />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://www.metalsquare.com/" />
-    <link rel="icon" href="/favicon.ico" sizes="any" />
-    <link rel="icon" type="image/png" href="/favicon.png" />
-    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="icon" type="image/png" href="/metalsquare-symbol.png" />
+    <link rel="apple-touch-icon" href="/metalsquare-symbol.png" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
@@ -90,8 +89,8 @@
   </head>
   <body>
     <!-- Static hidden Netlify Forms definitions for React + Vite build-time detection -->
-    <form name="contact-enquiry" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
-      <input type="hidden" name="form-name" value="contact-enquiry" />
+    <form name="contact" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" hidden>
+      <input type="hidden" name="form-name" value="contact" />
       <input type="text" name="bot-field" />
       <input type="text" name="name" />
       <input type="email" name="email" />
@@ -101,7 +100,7 @@
       <textarea name="message"></textarea>
     </form>
 
-    <form name="newsletter-subscription" method="POST" data-netlify="true" netlify-honeypot="bot-field" hidden>
+    <form name="newsletter-subscription" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" hidden>
       <input type="hidden" name="form-name" value="newsletter-subscription" />
       <input type="text" name="bot-field" />
       <input type="email" name="email" />

@@ -64,7 +64,7 @@ export const SITE_INFO = {
   domain: 'https://www.metalsquare.com',
   logoWhite: '/assets/images/Logo_white-1.png',
   logoBlack: '/assets/images/Logo_black-1.png',
-  favicon: '/favicon.png',
+  favicon: '/metalsquare-symbol.png',
   address: 'Plot no-8, Sector-1A Opp. DAKC, KoperKhairne, Navi Mumbai- 400 709',
   customerCareEmail: 'customercare@metalsquare.com',
   salesEmail: 'sales@metalsquare.com',
